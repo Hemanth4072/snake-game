@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'game.css' %}">
+</head>
+<body>
+    <h1>Snake Game</h1>
+    <div class="game-container">
+        <canvas id="game-board" width="400" height="400"></canvas>
+        <div class="game-info">
+            <div class="score">Score: <span id="score">0</span></div>
+            <div class="high-scores">
+                <h2>High Scores</h2>
+                <ol id="high-scores-list"></ol>
+            </div>
+            <div class="game-controls">
+                <button id="start-btn">Start</button>
+                <button id="pause-btn">Pause</button>
+                <button id="restart-btn">Restart</button>
+            </div>
+        </div>
+    </div>
+    <script src="{% static 'game.js' %}"></script>
+</body>
+</html>
